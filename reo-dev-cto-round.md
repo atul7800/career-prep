@@ -414,3 +414,177 @@ The way I use it: I decide the scope first, I give it clear limits, and I test t
 For example, once the AI told me Salesforce did not support PKCE login. I checked myself, found the "Authorization Code with PKCE" option, and connected it successfully.
 
 So for me AI makes me faster, but I stay responsible for whether the result is correct.
+
+---
+
+## Claude question bank — from the CTO invite agenda
+
+These questions follow the five agenda points in the invite from Gaurav Jain (CTO). His focus is "strategic alignment, long-term potential, and final executive check". Where one of these is close to a ChatGPT question, the tag says so, so Atul can pick one version.
+
+### Agenda 1: Motivation, mission and growth journey
+
+### A1. What do you know about Reo.dev and where the company is today?
+[Added by: Claude] [Status: Draft]
+
+**Answer:**
+
+Reo.dev helps companies that sell to developers. It looks at what developers do, for example on GitHub, in docs and in the product, and turns that into signals. The signals show which companies are really interested, so the sales and marketing teams know who to talk to and when.
+
+I also read that you raised an 11.3 million dollar Series A this year, led by Elevation Capital, and that you are growing in the US. So this is a stage where the customer base is growing fast, and keeping those customers happy matters a lot. I think that is where a Technical Account Manager can really help.
+
+_Atul: check Reo.dev's homepage tonight and use their own words for what they do._
+
+### A2. What excites you about joining a company at this stage?
+[Added by: Claude] [Status: Draft]
+
+**Answer:**
+
+At this stage, things are not fully set yet. The customer process, the playbooks, even parts of the product are still being shaped. I like that, because my work can actually shape how things are done.
+
+At a big company, I would follow a process someone else built. Here, I can help build it.
+
+I also like that the product is technical and the customers are technical. So I can use what I know about APIs and integrations every day, not just manage accounts.
+
+### Agenda 2: Ownership, accountability and customer advocacy
+
+### A3. Tell me about a mistake you made and how you handled it.
+[Added by: Claude] [Status: Draft — similar to ChatGPT's Q18, but this one uses a real story]
+
+**Answer:**
+
+A customer asked for a change to how labels look in their app. Internally, our team discussed two changes together: label size and label wrapping. Later someone shared a release date, but the message did not clearly say which change it was for.
+
+I understood it as the date for the change the customer wanted. Then I realised the release only covered the other change.
+
+So I went back and traced where the date came from. I found the wording that caused the confusion and explained it to the team. Then I sent the customer a correction about their actual request.
+
+What I learned: before I share a date with a customer, I confirm exactly which change that date is for.
+
+### A4. Tell me about a time you took ownership of something that was not handed to you fully ready.
+[Added by: Claude] [Status: Draft]
+
+**Answer:**
+
+I took over a customer's migration project from a colleague. The customer was moving their apps from another platform to ToolJet. I worked inside the customer's own systems, with a laptop and accounts that they gave me.
+
+I had four handover sessions with my colleague, and I had to get up to speed quickly. One early blocker was that the team could not export the apps from the old platform. I found the reason: only an Administrator role was allowed to export. Once we knew that, it was clear what access was needed.
+
+The project is still going on. But I owned it from the day I took it over.
+
+### A5. Tell me about a time you pushed for something the customer needed.
+[Added by: Claude] [Status: Draft — similar to ChatGPT's Q6; different story]
+
+**Answer:**
+
+A customer needed a list of users who belong to several groups at the same time. Our API gave users who belong to any of the groups, not all of them. They were also seeing some errors.
+
+Engineering asked what data the customer actually needed. I checked with the customer. They only needed usernames and email addresses.
+
+That small detail changed the plan. Engineering decided to build a new, lighter API, instead of changing the big existing one.
+
+Then I sent the customer an update about the plan, but I did not promise a date, because we did not have one yet.
+
+### Agenda 3: Cross-functional work and business outcomes
+
+### A6. Tell me about a time your work helped a business outcome.
+[Added by: Claude] [Status: Draft — uses the same story as ChatGPT's Q6 and Q9, told for business impact]
+
+**Answer:**
+
+A customer's security team said they could not approve go-live without two features: links that expire, and passwords that expire.
+
+I treated it as a blocker, not a normal feature request. I collected the exact requirements, escalated it to Engineering, and kept following up when the dates moved.
+
+Engineering built it and released it in a long-term support version.
+
+My part was making sure the request did not get lost, and that the customer always knew where it stood. I did not build the feature myself.
+
+### A7. How do you work with Product and Engineering when a customer escalates?
+[Added by: Claude] [Status: Draft — similar to ChatGPT's Q8; this one adds a real escalation]
+
+**Answer:**
+
+One customer sent a long list of requirements and was not happy with how things were going.
+
+I wrote a reply that went through each requirement one by one. I used only answers that my manager, Product and Engineering had approved, and I did not add any promises. The Product Manager reviewed it before it went out.
+
+I also made a simple tracker. It listed every issue with its current status, the permanent fix, and the date if we had one. Then I set up a call between the customer and our Product and Engineering teams.
+
+The point was that everyone, the customer and our teams, looked at the same facts.
+
+### Agenda 4: Leadership, career goals and fast-paced startups
+
+### A8. What is your leadership approach? Have you led people?
+[Added by: Claude] [Status: Draft]
+
+**Answer:**
+
+I have not managed a team yet. That is honest.
+
+But I lead through ownership. When a customer issue involves many people, I take charge of moving it forward. I make the tracker, I set up the call, I follow up, and I keep everyone updated.
+
+For me, leading means people can trust that if I own something, it will not be dropped. I want to grow into leading people too. But first I want to be the person others can rely on.
+
+### A9. Tell me about a time you had to learn something new very quickly.
+[Added by: Claude] [Status: Draft]
+
+**Answer:**
+
+When I applied to ToolJet, the hiring task was to build an app on ToolJet. I had never used ToolJet before. I learned it during the task and built a working app that could add, edit and delete data. And I got the job.
+
+It happened again when I joined the customer migration project. I had four handover sessions and then had to work on my own inside the customer's systems.
+
+I learn fastest by doing real work and asking specific questions.
+
+### A10. How do you handle many customers and tasks at the same time?
+[Added by: Claude] [Status: Draft — related to ChatGPT's Q16]
+
+**Answer:**
+
+First, I sort by impact. Is the customer blocked? Is a go-live at risk? Is there a workaround? A blocked customer comes first.
+
+Second, I write things down. For a big escalation, I keep a tracker with each issue, its status and the next date.
+
+Third, I give updates even when there is no news yet. Then customers don't have to chase me, and I can focus on the real work.
+
+### Agenda 5: Culture, values and expectations
+
+### A11. What kind of work culture brings out your best?
+[Added by: Claude] [Status: Draft]
+
+**Answer:**
+
+I do my best work where people are honest and things move fast. I like it when people say clearly what is going wrong, so it gets fixed early.
+
+I also like being trusted with ownership. Give me a clear goal, and let me figure out how to reach it. I will ask when I am stuck.
+
+And I like working close to Engineering and Product. In a technical product, that is where a customer problem actually gets solved.
+
+### A12. What do you expect from us, and from your manager?
+[Added by: Claude] [Status: Draft]
+
+**Answer:**
+
+I expect clear goals, so I know what success looks like in this role.
+
+I expect honest feedback, early and often. I am still growing into the account-management side, so feedback helps me improve faster.
+
+And I hope to have access to the product and engineering teams, so I can solve customer problems properly and don't just pass them on.
+
+### Final executive check
+
+### A13. Is there anything that worries you about this role?
+[Added by: Claude] [Status: Draft]
+
+**Answer:**
+
+The part I need to learn most is the business side of account management: renewals, account plans and growing an account. I have done the technical and customer side every day, but not with that title.
+
+I am not worried about it. I am clear that it is my learning area. In the first few months, I would learn how your team does it, and ask for feedback early.
+
+### More questions to ask Gaurav (different from ChatGPT's Q24)
+[Added by: Claude] [Status: Draft]
+
+- As CTO, what do you want the Technical Account Manager to bring back from customers to the product and engineering team?
+- What does a great customer relationship look like at Reo.dev one year from now?
+- After the Series A, what is the biggest change you expect in how you work with customers?
