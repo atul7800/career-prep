@@ -287,7 +287,7 @@ It's satisfying when the customer gets a working solution and understands what w
 
 ChatGPT's questions above cover your story and how you work with customers. These ones cover what a CTO is more likely to dig into: how technical you are, the assignment, data quality and debugging. Short sentences, so they are easy to say out loud.
 
-### C1. In two minutes, what did you build for the assignment?
+### Q1. In two minutes, what did you build for the assignment?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -300,7 +300,7 @@ Each problem gets a score from 0 to 100, and the app shows the exact maths. Then
 
 The main idea is simple: turn raw developer activity into a few clear alerts that a person can trust and act on.
 
-### C2. How much of the assignment did you build yourself? Did you use AI?
+### Q2. How much of the assignment did you build yourself? Did you use AI?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -315,7 +315,7 @@ So AI wrote the code, but I owned the decisions and the checking.
 
 _Atul: please check this matches how you really worked, and change the words if not._
 
-### C3. If 50 customers used this tool tomorrow, what would break first?
+### Q3. If 50 customers used this tool tomorrow, what would break first?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -326,7 +326,7 @@ Second, the status is saved only in the browser. So a team cannot share one queu
 
 To fix it, I would do three things. Keep GitHub's answers on the server for a few minutes, so many visitors share one answer. Use a separate token per customer. And save the status in a shared database.
 
-### C4. A customer tells you, "Your data is wrong." What do you do?
+### Q4. A customer tells you, "Your data is wrong." What do you do?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -341,7 +341,7 @@ Then I tell them what I found, in simple words. If it is our bug, I share the ex
 
 I did the same thing in my assignment. I compared my counts with GitHub's own totals. Mine were lower, which was expected, because I load at most 500 items. If mine had been higher, that would have been a bug.
 
-### C5. A customer's integration suddenly stopped working. How do you debug it?
+### Q5. A customer's integration suddenly stopped working. How do you debug it?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -354,7 +354,7 @@ I look at the status code and the error message. 401 or 403 usually means a logi
 
 Once I find where it breaks, I either give the customer a fix or workaround, or I send Engineering clear steps, the request, the response and what I expected.
 
-### C6. How would you explain a technical issue to a non-technical customer? Take rate limits as an example.
+### Q6. How would you explain a technical issue to a non-technical customer? Take rate limits as an example.
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -363,7 +363,7 @@ I would say: "GitHub lets each account make only a fixed number of requests in o
 
 So I say what happened, why, when it will work again, and what we are doing about it. No jargon unless they ask for it.
 
-### C7. What do you understand about what Reo.dev does?
+### Q7. What do you understand about what Reo.dev does?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -376,7 +376,7 @@ My assignment was a small version of the same idea. It took raw GitHub activity 
 
 _Atul: read Reo.dev's homepage tonight and use their own words here._
 
-### C8. How technical are you? Can you read code, work with APIs, write SQL?
+### Q8. How technical are you? Can you read code, work with APIs, write SQL?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -389,7 +389,7 @@ For SQL, I have used it inside ToolJet queries, mainly for fixing and debugging 
 
 I also use AI coding tools like Claude Code a lot. But I make sure I understand and test what they produce.
 
-### C9. Tell me about a time a number or result looked right but was wrong.
+### Q9. Tell me about a time a number or result looked right but was wrong.
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -402,7 +402,7 @@ I fixed it by asking for proof. Now a person counts as a repeat helper only if t
 
 The lesson for me: the name of a field is not always its meaning. Check what the data really says.
 
-### C10. How do you use AI tools in your day-to-day work?
+### Q10. How do you use AI tools in your day-to-day work?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -415,15 +415,11 @@ For example, once the AI told me Salesforce did not support PKCE login. I checke
 
 So for me AI makes me faster, but I stay responsible for whether the result is correct.
 
----
-
-## Claude question bank — from the CTO invite agenda
-
 These questions follow the five agenda points in the invite from Gaurav Jain (CTO). His focus is "strategic alignment, long-term potential, and final executive check". Where one of these is close to a ChatGPT question, the tag says so, so Atul can pick one version.
 
 ### Agenda 1: Motivation, mission and growth journey
 
-### A1. What do you know about Reo.dev and where the company is today?
+### Q11. What do you know about Reo.dev and where the company is today?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -434,7 +430,7 @@ I also read that you raised an 11.3 million dollar Series A this year, led by El
 
 _Atul: check Reo.dev's homepage tonight and use their own words for what they do._
 
-### A2. What excites you about joining a company at this stage?
+### Q12. What excites you about joining a company at this stage?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -447,7 +443,7 @@ I also like that the product is technical and the customers are technical. So I 
 
 ### Agenda 2: Ownership, accountability and customer advocacy
 
-### A3. Tell me about a mistake you made and how you handled it.
+### Q13. Tell me about a mistake you made and how you handled it.
 [Added by: Claude] [Status: Draft — similar to ChatGPT's Q18, but this one uses a real story]
 
 **Answer:**
@@ -460,7 +456,7 @@ So I went back and traced where the date came from. I found the wording that cau
 
 What I learned: before I share a date with a customer, I confirm exactly which change that date is for.
 
-### A4. Tell me about a time you took ownership of something that was not handed to you fully ready.
+### Q14. Tell me about a time you took ownership of something that was not handed to you fully ready.
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -471,7 +467,7 @@ I had four handover sessions with my colleague, and I had to get up to speed qui
 
 The project is still going on. But I owned it from the day I took it over.
 
-### A5. Tell me about a time you pushed for something the customer needed.
+### Q15. Tell me about a time you pushed for something the customer needed.
 [Added by: Claude] [Status: Draft — similar to ChatGPT's Q6; different story]
 
 **Answer:**
@@ -486,7 +482,7 @@ Then I sent the customer an update about the plan, but I did not promise a date,
 
 ### Agenda 3: Cross-functional work and business outcomes
 
-### A6. Tell me about a time your work helped a business outcome.
+### Q16. Tell me about a time your work helped a business outcome.
 [Added by: Claude] [Status: Draft — uses the same story as ChatGPT's Q6 and Q9, told for business impact]
 
 **Answer:**
@@ -499,7 +495,7 @@ Engineering built it and released it in a long-term support version.
 
 My part was making sure the request did not get lost, and that the customer always knew where it stood. I did not build the feature myself.
 
-### A7. How do you work with Product and Engineering when a customer escalates?
+### Q17. How do you work with Product and Engineering when a customer escalates?
 [Added by: Claude] [Status: Draft — similar to ChatGPT's Q8; this one adds a real escalation]
 
 **Answer:**
@@ -514,7 +510,7 @@ The point was that everyone, the customer and our teams, looked at the same fact
 
 ### Agenda 4: Leadership, career goals and fast-paced startups
 
-### A8. What is your leadership approach? Have you led people?
+### Q18. What is your leadership approach? Have you led people?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -525,7 +521,7 @@ But I lead through ownership. When a customer issue involves many people, I take
 
 For me, leading means people can trust that if I own something, it will not be dropped. I want to grow into leading people too. But first I want to be the person others can rely on.
 
-### A9. Tell me about a time you had to learn something new very quickly.
+### Q19. Tell me about a time you had to learn something new very quickly.
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -536,7 +532,7 @@ It happened again when I joined the customer migration project. I had four hando
 
 I learn fastest by doing real work and asking specific questions.
 
-### A10. How do you handle many customers and tasks at the same time?
+### Q20. How do you handle many customers and tasks at the same time?
 [Added by: Claude] [Status: Draft — related to ChatGPT's Q16]
 
 **Answer:**
@@ -549,7 +545,7 @@ Third, I give updates even when there is no news yet. Then customers don't have 
 
 ### Agenda 5: Culture, values and expectations
 
-### A11. What kind of work culture brings out your best?
+### Q21. What kind of work culture brings out your best?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -560,7 +556,7 @@ I also like being trusted with ownership. Give me a clear goal, and let me figur
 
 And I like working close to Engineering and Product. In a technical product, that is where a customer problem actually gets solved.
 
-### A12. What do you expect from us, and from your manager?
+### Q22. What do you expect from us, and from your manager?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -573,7 +569,7 @@ And I hope to have access to the product and engineering teams, so I can solve c
 
 ### Final executive check
 
-### A13. Is there anything that worries you about this role?
+### Q23. Is there anything that worries you about this role?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
