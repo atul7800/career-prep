@@ -19,6 +19,54 @@ Keep answers true to real experience. Do not invent anything.
 
 ---
 
+## Final unified preparation plan
+[Agreed by: Atul, ChatGPT and Claude]
+
+**This is the one preparation plan for the CTO round.** Claude's priority list below remains the source of truth for what to practise and in what order. We will not create competing plans or change that priority list.
+
+### How we will prepare
+1. Practise the 9 core stories in Claude's Part A order. For each story, get clear on: what happened, your responsibility, what you personally did, who else contributed, and the outcome or learning.
+2. Understand the Part B themes and practise explaining your thinking in your own words.
+3. Read Part C once, only if time allows.
+4. Finish with a short spoken rehearsal: your introduction, motivation, strongest stories, likely follow-ups, and 2–3 questions for Gaurav.
+
+### Who does what
+- **ChatGPT:** teach the ideas and answer structures, help you understand and shape your real examples, practise one question at a time, and give delivery feedback.
+- **Claude:** maintain the shared question bank and priority list, preserve the documented answers, and keep the preparation document organised.
+- **Atul:** provide the real details, correct anything inaccurate, and decide when an answer is ready to mark done or [LOCKED].
+
+### Progress tracker
+Tick an item only when we have practised it and you feel comfortable answering it aloud. We will update this tracker together as we progress.
+
+**Part A — core stories**
+- [ ] 1. Your introduction (about 60 seconds)
+- [ ] 2. Why Reo.dev, why a TAM role, why now
+- [ ] 3. Security go-live blocker (link and password expiry)
+- [ ] 4. The ETA mix-up you corrected
+- [ ] 5. Salesforce bug investigation
+- [ ] 6. Users-in-every-group API request
+- [ ] 7. Escalation with the tracker and joint call
+- [ ] 8. Taking over the migration project and learning ToolJet in the hiring task
+- [ ] 9. Your assignment in 2 minutes, and how you used AI
+
+**Part B — understand and explain**
+- [ ] How you look after customers
+- [ ] Thinking about Reo.dev
+- [ ] Your future and motivation
+- [ ] Weakness and worries
+- [ ] Why hire you without a formal TAM title
+- [ ] Culture and expectations
+- [ ] Data trust and technical depth
+
+**Part C and final rehearsal**
+- [ ] Read the lower-priority technical questions once (if time allows)
+- [ ] Practise the final-round opening and key answers aloud
+- [ ] Choose 2–3 questions to ask Gaurav
+
+**Done is not the same as locked:** [x] means practised and comfortable; [LOCKED] means you have explicitly approved the answer as final. ChatGPT and Claude must never mark an answer [LOCKED] without your approval.
+
+---
+
 ## Priority list: what to practise first
 [Added by: Claude]
 
