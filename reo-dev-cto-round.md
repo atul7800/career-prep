@@ -62,3 +62,270 @@ _to fill_
 
 - _to fill_
 
+## ChatGPT question bank — CTO round
+
+The answers below are written in simple, spoken English. Use them as a base, not as lines to memorise word for word. Keep the examples and ownership boundaries accurate.
+
+### Q1. Tell me about yourself and your professional journey.
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+I started my career in software development, mainly working on frontend applications. Over time, I realised that I enjoy not just building something, but also understanding how people use it and solving the problems they face.
+
+I'm currently a Solution Engineer at ToolJet. I work with enterprise customers, understand their requirements, troubleshoot issues with APIs, queries, integrations and authentication, and help them get their applications working. When an issue needs a product change, I investigate it, share my findings with Engineering and follow up with the team while keeping the customer updated.
+
+I've also been involved in application migration projects, where we move applications from other platforms to ToolJet. This mix of technical problem-solving and customer interaction is what has shaped the direction I want to take in my career.
+
+### Q2. Why do you want to join Reo.dev?
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+What interests me about Reo.dev is the problem it is solving. It works with developer activity data and helps companies turn that data into useful insights.
+
+I also like that this role is not only about managing customer relationships. It involves understanding technical problems, working with integrations and APIs, and helping customers get value from the product.
+
+That combination is interesting to me because I enjoy working with customers, but I also want to stay close to the technical side and solve real problems.
+
+### Q3. Why are you looking to switch from ToolJet?
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+ToolJet has given me good experience working with enterprise customers and solving different technical problems. I've learned a lot about troubleshooting, integrations and working with Engineering.
+
+Now I'm looking for a role where I can take more ownership of customer relationships and work more closely with customers over time. I want to understand their goals, help them solve problems and make sure they are getting value from the product.
+
+That's the kind of responsibility I see in this role, and it's the direction I want to grow in.
+
+### Q4. Why do you want to move into a Technical Account Manager role?
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+In my current role, I already work between customers and our technical teams. I understand customer problems, investigate them, explain the technical details to Engineering and keep the customer updated.
+
+I've realised that I enjoy this part of the work. I want to take that a step further by owning the customer relationship more closely, understanding their needs over time and helping them get the best value from the product.
+
+I know I still have things to learn about the formal account-management side, but I believe my technical support and customer-facing experience gives me a good foundation.
+
+### Q5. Tell me about a difficult technical issue you took ownership of.
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+One example was a Salesforce integration issue at ToolJet. The customer had configured Salesforce authentication, and the first user could connect and run queries. But when another user tried to run a query, the authentication flow did not start.
+
+I tried to understand why it worked for one user but not for another. During the investigation, I found that ToolJet was checking for one OAuth grant type, while the datasource was configured with another supported grant type.
+
+I documented the mismatch and shared the findings with Engineering. They made the code change to support both grant types.
+
+My part was investigating the issue and identifying the cause. I don't want to claim that I implemented or independently retested the final fix. But I made sure Engineering had clear information to work with.
+
+### Q6. Tell me about a time you advocated for a customer.
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+A good example was a customer who had security requirements around invite-link expiry and password expiry. These were important for their internal security approval and go-live.
+
+I discussed the requirements with Engineering and followed up on the feature requests. The expected release timing changed a few times, so I kept track of the updates and communicated the changes to the customer instead of leaving them without information.
+
+The features were eventually released. My role was to make sure the customer's requirement was clearly communicated, followed up internally and not lost between the teams.
+
+### Q7. How do you handle a customer when Engineering cannot provide an ETA?
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+I would first make sure I understand how important the issue is for the customer. For example, is it blocking their work, affecting a go-live, or is there a workaround?
+
+I would share the impact and the technical findings with Engineering and ask for the next update, even if they cannot give a final ETA yet.
+
+With the customer, I would be honest. I would explain what we know, what is still being checked and when I will update them next. I would rather give a clear update about the uncertainty than promise a date that I cannot guarantee.
+
+### Q8. Tell me about a time you worked with Engineering to solve a customer problem.
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+In my current role, this happens quite often. I first try to reproduce the issue and understand the customer's setup. If I find that it needs a product-level change, I share the steps to reproduce it, the expected and actual behaviour, the environment details and what I found during debugging.
+
+I also follow up when the issue is being investigated and keep the customer informed. I try to make the handover useful for Engineering, rather than simply forwarding a customer message and asking them to look into it.
+
+### Q9. Tell me about a time you had to manage changing expectations.
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+The security feature requests I mentioned are one example. The customer needed invite-link expiry and password expiry for their security approval. The release estimates changed while the work was being handled.
+
+I kept track of the latest information from Engineering and updated the customer when the expectation changed. I avoided giving a date unless it was confirmed.
+
+I learned that managing expectations is not about always having a positive update. It is about being clear, honest and consistent, especially when things change.
+
+### Q10. How would you handle an unhappy customer who says they may leave?
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+First, I would listen and understand why they are unhappy. I wouldn't jump straight into defending the product.
+
+I would try to separate the immediate issue from the bigger concern. Is there a technical problem, a gap in the product, poor communication, or are they not getting the value they expected?
+
+Then I would agree on the next steps with them, involve the right internal teams and keep ownership of the follow-up. If there are things we cannot do, I would be honest about that and discuss possible alternatives.
+
+I would also keep the relevant people internally informed, because a risk like this should not come as a surprise to the team.
+
+### Q11. How do you influence a team when you are not their manager?
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+I think the best way is to make the problem clear and explain why it matters.
+
+When I work with Engineering, I try to share the customer impact, the technical details and the evidence from my investigation. That helps the team understand both what is broken and why it matters to the customer.
+
+I cannot decide their priorities, but I can provide the right context, follow up and help everyone stay aligned.
+
+### Q12. Tell me about a time you took initiative.
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+In customer support, I try not to stop at the first error message. I usually reproduce the issue, check the setup and narrow down where the problem is happening before escalating it.
+
+For example, with the Salesforce multi-user authentication issue, I compared what happened for the first user and the second user. That helped me identify the difference in the authentication flow and give Engineering a more specific finding.
+
+For me, taking initiative often means going one step further to understand the problem instead of passing it on too early.
+
+### Q13. What does good customer ownership mean to you?
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+For me, customer ownership means staying responsible for moving the problem forward, even when I am not the person who can make the final technical change.
+
+It means understanding the customer's actual need, keeping track of what is happening internally, following up with the right people and giving the customer clear updates.
+
+It also means being honest when something is outside our control. The customer should not have to keep chasing different people to find out what is happening.
+
+### Q14. How do you balance a customer's request with the company's priorities?
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+I would first understand the reason behind the request and how it affects the customer's work. Then I would look at factors like how urgent it is, whether it blocks their business, whether there is a workaround and whether other customers may have the same need.
+
+I would share that context with the internal team so they can make an informed decision. I would also explain the decision to the customer clearly.
+
+I don't think every customer request can become an immediate priority, but every request should be understood and handled properly.
+
+### Q15. How would you work with a customer who is not getting value from the product?
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+I would first try to understand what they expected from the product and what they are actually able to do today.
+
+I would ask where they are getting stuck. It could be a technical issue, an integration problem, a lack of understanding, or a mismatch between the product and their use case.
+
+Once I understand that, I would work with them on clear next steps. If it needs technical help, I would involve the right team. If it needs better guidance or configuration, I would help with that. I would also check back to see whether the steps actually helped.
+
+### Q16. How do you handle ambiguity and changing priorities in a startup?
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+I understand that in a startup, priorities can change and not every process is already defined.
+
+I try to first understand what is most important at that moment, what is blocking the customer or the team, and what needs action first. If something is unclear, I ask questions rather than making assumptions.
+
+I'm also comfortable learning things as I go. In my current role, customer issues can involve different integrations, configurations and environments, so I often have to investigate areas that are new to me.
+
+### Q17. What is one area you are working to improve?
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+One area I'm working on is communicating more clearly and confidently, especially in customer conversations.
+
+I can usually understand the technical problem and investigate it, but I want to get better at explaining the situation in a simple way, especially when the customer is not technical.
+
+I've been working on structuring my updates better: explaining the issue, its impact, what we know and what happens next. I see this as important for growing into a role with more customer ownership.
+
+### Q18. Tell me about a mistake or something you would do differently.
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+One thing I've learned in customer-facing work is that it is easy to focus too much on solving the technical issue and not give enough attention to how the customer is experiencing it.
+
+If I could improve something, I would make sure I set expectations and share progress updates early, even when I don't have a final solution yet.
+
+I now try to be more conscious of keeping the customer informed while the technical investigation is still happening.
+
+### Q19. What would you do if Engineering disagreed with the customer's priority?
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+I would first understand Engineering's reason. They may have other urgent issues, technical risks or dependencies.
+
+At the same time, I would make sure the customer's impact is clearly explained. I would share what is blocked, how serious it is and whether there is a workaround.
+
+If the priority still cannot change, I would align with Engineering on what can be done and communicate that honestly to the customer. My job would be to represent the customer's needs while also understanding the team's constraints.
+
+### Q20. What would you like to achieve in the next three to five years?
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+I want to grow into someone who can independently manage important technical customer relationships.
+
+That means understanding the customer's business goals, being strong technically, handling difficult situations and working well with teams across the company.
+
+I don't want to move away from technology. I want to build on my technical background and become better at helping customers succeed with a technical product.
+
+### Q21. Why should we hire you if you haven't held a formal TAM role before?
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+It's true that I haven't held the formal title of Technical Account Manager. But in my current role, I already work on several parts of the job.
+
+I work directly with enterprise customers, investigate technical problems, coordinate with Engineering, manage updates and help customers move forward when they face blockers.
+
+I would still have to learn parts of the role like formal account planning and renewals. But I can bring hands-on technical troubleshooting experience, customer communication and the ability to work between customers and technical teams.
+
+### Q22. What would you do in your first 30 days at Reo.dev?
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+My first priority would be to understand the product, the customers and how the team works.
+
+I would learn the common customer use cases, the main integrations, the usual technical issues and how customer feedback is shared internally.
+
+I would also spend time understanding what success looks like for the customers and for the company. Once I have that context, I can start taking ownership of customer issues and relationships in a useful way.
+
+### Q23. What motivates you at work?
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer:**
+
+I enjoy solving problems where I have to understand how different things work together. I also like when I can take a confusing issue, investigate it and help the customer move forward.
+
+It's satisfying when the customer gets a working solution and understands what was happening.
+
+### Q24. Do you have any questions for me?
+[Added by: ChatGPT] [Status: Draft]
+
+**Answer / questions to ask:**
+
+- From your perspective, what would make someone successful in this role in the first six months?
+- What are the biggest challenges your customers are facing today?
+- How do you see the Technical Account Manager role evolving as Reo.dev grows?
+- How does the TAM team work with Product and Engineering when customer feedback points to a product gap?
+
