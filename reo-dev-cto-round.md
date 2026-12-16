@@ -136,13 +136,13 @@ That combination is interesting to me because I enjoy working with customers, bu
 
 **Answer:**
 
-Honestly, I don't have any major complaints about ToolJet. The team is good, my manager is supportive, and I've had a good experience working here.
+Honestly, I don't have any major issues with ToolJet. I've had a good experience there. The team is good, my manager has been supportive, and I've had opportunities to work with enterprise customers.
 
-When I joined ToolJet, I was coming out of a difficult phase in my career after losing my previous job. At that point, my priority was to get back into a job, so I didn't think much about the compensation.
+When I joined ToolJet, I was coming out of a difficult phase in my career, so my priority was to get back into a stable role. Compensation wasn't something I focused on as much at that point.
 
-But now I've spent around one and a half years here, and I feel my compensation is not quite where I'd like it to be, considering my experience and the work I'm doing.
+Now that I've spent some time here and have a better understanding of my responsibilities and where I stand in my career, I feel my current compensation is lower than what I'm targeting for this stage of my career.
 
-I did receive an appraisal a few months ago, and I appreciate that, but the revision wasn't quite what I was expecting. So I feel it's a reasonable time for me to explore other opportunities.
+I did receive an appraisal recently, and while I appreciate that, the outcome wasn't quite what I was hoping for. So I'm exploring opportunities that are a better fit for me, both in terms of the work and compensation.
 
 ### Q4. Why do you want to move into a Technical Account Manager role?
 [Added by: ChatGPT] [Status: Draft]
