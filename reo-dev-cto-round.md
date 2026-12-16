@@ -149,20 +149,44 @@ I did receive an appraisal a few months ago, and I appreciate that, but the revi
 
 **Answer:**
 
-In my current role, I work closely with customers on the technical side, including troubleshooting, implementation and integrations. I've realised that I enjoy this kind of work.
+I'm already doing work that involves interacting with customers, especially on the technical side, like troubleshooting, implementation and integrations.
 
-So when I started looking for new opportunities, I wanted something where I could build on the experience I already have. And I feel this role is relevant to that.
+Over time, I've realised that I enjoy this kind of work. So when I decided to explore new opportunities, I was looking for something where I could build on the experience I've gained so far.
+
+And I feel this role is quite relevant to what I'm looking for.
 
 ### Q5. Tell me about a difficult technical issue you took ownership of.
 [Added by: ChatGPT] [Status: Draft]
 
 **Answer:**
 
-One example was a Salesforce integration issue at ToolJet. The customer had configured Salesforce authentication, and the first user could connect and run queries. But when another user tried to run a query, the authentication flow did not start.
+One example was a Salesforce datasource integration issue that I investigated at ToolJet.
 
-I reproduced the issue using a second account and used the browser's DevTools to compare what happened for the first and second users. That helped narrow the investigation to the authentication flow and PKCE.
+The customer had configured a Salesforce datasource in their ToolJet application. The interesting part was that everything was working for the user who had configured the datasource. They could execute queries and retrieve data successfully. However, when other users tried to execute queries using the same datasource, they weren't getting any data.
 
-A developer then identified the actual cause in the code and implemented the fix. My contribution was reproducing the issue, gathering evidence through DevTools and giving Engineering a clear case to investigate. I didn't identify the underlying code-level cause or implement the fix myself.
+I started investigating this through the browser's DevTools, particularly the Network tab. I wanted to understand what was happening when these users executed the queries and what response they were getting from the backend.
+
+I noticed that for the other users, ToolJet was returning an error indicating that token data didn't exist for those users.
+
+Now, this was actually expected to some extent because the user who configured the datasource had already authenticated with Salesforce, and their token was stored in ToolJet. The other users hadn't authenticated yet, so they didn't have their own tokens.
+
+But ToolJet should have handled this situation by initiating the authentication flow for those users and redirecting them to Salesforce.
+
+So I discussed the issue with one of my colleagues from the Engineering team, and we started looking into the code responsible for handling authentication when a user executes a query.
+
+During the investigation, we understood that ToolJet handled authentication at two different stages: first, when a user configured the datasource, and second, when another user tried to execute a query without having an existing token.
+
+We then looked at the grant-type configuration. Salesforce supports the standard Authorization Code flow and Authorization Code flow with PKCE. ToolJet also allowed the customer to select either of these while configuring the Salesforce datasource.
+
+In this particular case, the customer had selected Authorization Code with PKCE.
+
+However, in the code responsible for initiating authentication during query execution, there was a condition that checked only whether the grant type was equal to `authorization_code`.
+
+Because the configured value was `authorization_code_pkce`, that condition evaluated to false. As a result, the authentication flow wasn't initiated for the other users.
+
+We identified this mismatch and shared our findings with the Product and Engineering teams. Engineering then fixed the condition to handle both grant types.
+
+So my involvement was reproducing the issue, inspecting the backend responses through DevTools, understanding the authentication flow with Engineering and helping narrow down the problem to the grant-type check. The actual code-level fix was implemented by the developer.
 
 ### Q6. Tell me about a time you advocated for a customer.
 [Added by: ChatGPT] [Status: Draft]
