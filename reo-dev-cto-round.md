@@ -19,6 +19,48 @@ Keep answers true to real experience. Do not invent anything.
 
 ---
 
+## Priority list: what to practise first
+[Added by: Claude]
+
+**Why this list:** the file has about 50 questions, but most of them reuse the same few stories. So practise these 9 stories out loud until they feel easy. Then, for any question, pick the story that fits.
+
+**How to read the numbers:** "GPT Q5" means Q5 in ChatGPT's section. "Claude Q12" means Q12 in Claude's section.
+
+### Part A: core stories (practise out loud)
+
+| # | Story | Use it for | Questions it answers |
+|---|---|---|---|
+| 1 | Your intro (about 60 seconds) | "Tell me about yourself" | GPT Q1 |
+| 2 | Why Reo.dev, why a TAM role, why now | Motivation (Agenda 1) | GPT Q2, Q3, Q4 · Claude Q10, Q11 |
+| 3 | Security go-live blocker (link and password expiry) | Customer advocacy, changing ETAs, business outcome | GPT Q6, Q7, Q9 · Claude Q15 |
+| 4 | The ETA mix-up you corrected | Mistakes, accountability | Claude Q12 (GPT Q18 is the general version) |
+| 5 | Salesforce bug: you reproduced it, a developer found the cause | Technical ownership, initiative, working with Engineering | GPT Q5, Q8, Q12 |
+| 6 | Users-in-every-group API request | Pushing for the customer, turning feedback into product changes | Claude Q14 · GPT Q31, Q32 |
+| 7 | Escalation with the tracker and the joint call | Cross-functional work, influence, leadership | Claude Q16, Q17 · GPT Q11, Q19 |
+| 8 | Taking over the migration project and learning ToolJet in the hiring task | Ownership, learning fast, startup pace | Claude Q13, Q18 · GPT Q16 |
+| 9 | Your assignment in 2 minutes, and how you used AI | If the CTO asks about the assignment or AI | Claude Q1, Q2, Q9 |
+
+### Part B: understand the idea, then say it in your own words
+
+- How you look after customers: GPT Q10, Q13, Q14, Q15, Q28
+- Thinking about Reo.dev: GPT Q25, Q26, Q27, Q29, Q30
+- Your future and motivation: GPT Q20, Q22, Q23
+- Weakness and worries: GPT Q17 · Claude Q22
+- Why hire you without the TAM title: GPT Q21
+- Culture and expectations: Claude Q20, Q21
+- Data trust and how technical you are: Claude Q4, Q7
+
+### Part C: read once, only if there is time
+
+- Claude Q3, Q5, Q6, Q8 (technical; not on the agenda)
+- Claude Q19 (GPT Q16 covers it)
+
+### Questions to ask Gaurav
+
+Pick 2 or 3 from GPT Q24 and the list at the end of Claude's section.
+
+---
+
 ### Q1. Tell me about yourself and your professional journey.
 [Added by: ChatGPT] [Status: Draft]
 
