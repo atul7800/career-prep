@@ -125,11 +125,7 @@ I've also been involved in application migration projects, where we move applica
 
 **Answer:**
 
-What interests me about Reo.dev is the problem it is solving. It works with developer activity data and helps companies turn that data into useful insights.
-
-I also like that this role is not only about managing customer relationships. It involves understanding technical problems, working with integrations and APIs, and helping customers get value from the product.
-
-That combination is interesting to me because I enjoy working with customers, but I also want to stay close to the technical side and solve real problems.
+What appeals to me about this role is the opportunity to work closely with customers, understand their challenges, and take ownership of helping them get the most out of the product by solving their problems and coordinating between the customers and the team.
 
 ### Q3. Why are you looking to switch from ToolJet?
 [Added by: ChatGPT] [Status: Draft]
