@@ -136,22 +136,22 @@ That combination is interesting to me because I enjoy working with customers, bu
 
 **Answer:**
 
-ToolJet has given me good experience working with enterprise customers and solving different technical problems. I've learned a lot about troubleshooting, integrations and working with Engineering.
+Honestly, I don't have any major complaints about ToolJet. The team is good, my manager is supportive, and I've had a good experience working here.
 
-Now I'm looking for a role where I can take more ownership of customer relationships and work more closely with customers over time. I want to understand their goals, help them solve problems and make sure they are getting value from the product.
+When I joined ToolJet, I was coming out of a difficult phase in my career after losing my previous job. At that point, my priority was to get back into a job, so I didn't think much about the compensation.
 
-That's the kind of responsibility I see in this role, and it's the direction I want to grow in.
+But now I've spent around one and a half years here, and I feel my compensation is not quite where I'd like it to be, considering my experience and the work I'm doing.
+
+I did receive an appraisal a few months ago, and I appreciate that, but the revision wasn't quite what I was expecting. So I feel it's a reasonable time for me to explore other opportunities.
 
 ### Q4. Why do you want to move into a Technical Account Manager role?
 [Added by: ChatGPT] [Status: Draft]
 
 **Answer:**
 
-In my current role, I already work between customers and our technical teams. I understand customer problems, investigate them, explain the technical details to Engineering and keep the customer updated.
+In my current role, I work closely with customers on the technical side, including troubleshooting, implementation and integrations. I've realised that I enjoy this kind of work.
 
-I've realised that I enjoy this part of the work. I want to take that a step further by owning the customer relationship more closely, understanding their needs over time and helping them get the best value from the product.
-
-I know I still have things to learn about the formal account-management side, but I believe my technical support and customer-facing experience gives me a good foundation.
+So when I started looking for new opportunities, I wanted something where I could build on the experience I already have. And I feel this role is relevant to that.
 
 ### Q5. Tell me about a difficult technical issue you took ownership of.
 [Added by: ChatGPT] [Status: Draft]
@@ -169,11 +169,11 @@ A developer then identified the actual cause in the code and implemented the fix
 
 **Answer:**
 
-A good example was a customer who had security requirements around invite-link expiry and password expiry. These were important for their internal security approval and go-live.
+A good example was a customer who needed invite-link expiry and password expiry features to get their internal security approval and move towards go-live.
 
-I discussed the requirements with Engineering and followed up on the feature requests. The expected release timing changed a few times, so I kept track of the updates and communicated the changes to the customer instead of leaving them without information.
+I made sure Engineering understood why these requirements were important for the customer, followed up on their progress and kept the customer informed when the expected release dates changed.
 
-The features were eventually released. My role was to make sure the customer's requirement was clearly communicated, followed up internally and not lost between the teams.
+The features were eventually released. I think this demonstrates customer advocacy because I didn't just pass on the requests; I made sure the customer's requirements and their impact weren't lost internally.
 
 ### Q7. How do you handle a customer when Engineering cannot provide an ETA?
 [Added by: ChatGPT] [Status: Draft]
@@ -290,11 +290,9 @@ I'm also comfortable learning things as I go. In my current role, customer issue
 
 **Answer:**
 
-One area I'm working on is communicating more clearly and confidently, especially in customer conversations.
+One thing I'd like to get better at is maintaining a consistent routine. Sometimes I get so involved in work or other things that I end up putting my personal routine on the back burner.
 
-I can usually understand the technical problem and investigate it, but I want to get better at explaining the situation in a simple way, especially when the customer is not technical.
-
-I've been working on structuring my updates better: explaining the issue, its impact, what we know and what happens next. I see this as important for growing into a role with more customer ownership.
+I'm absolutely willing to put in extra hours when work requires it, but I also want to make sure I'm giving time to myself and my personal goals. I think I need to be more consistent about maintaining that balance.
 
 ### Q18. Tell me about a mistake or something you would do differently.
 [Added by: ChatGPT] [Status: Draft]
@@ -334,11 +332,11 @@ I don't want to move away from technology. I want to build on my technical backg
 
 **Answer:**
 
-It's true that I haven't held the formal title of Technical Account Manager. But in my current role, I already work on several parts of the job.
+I agree that I don't have a formal TAM title, but I think I already have experience with many of the responsibilities this role requires.
 
-I work directly with enterprise customers, investigate technical problems, coordinate with Engineering, manage updates and help customers move forward when they face blockers.
+I've worked with enterprise customers, troubleshooting their issues, helping with product implementation in their environments, and coordinating with Engineering. I also make sure the customer and the internal team are kept informed, and gather the required information to investigate issues properly.
 
-I would still have to learn parts of the role like formal account planning and renewals. But I can bring hands-on technical troubleshooting experience, customer communication and the ability to work between customers and technical teams.
+I understand that there's still a lot I'll need to learn, especially the account management side of the role. But I believe I can bring my existing technical and customer-facing experience to the table and build on it.
 
 ### Q22. What would you do in your first 30 days at Reo.dev?
 [Added by: ChatGPT] [Status: Draft]
@@ -356,9 +354,7 @@ I would also spend time understanding what success looks like for the customers 
 
 **Answer:**
 
-I enjoy solving problems where I have to understand how different things work together. I also like when I can take a confusing issue, investigate it and help the customer move forward.
-
-It's satisfying when the customer gets a working solution and understands what was happening.
+I think it's a mix of both — being able to contribute to the team and knowing that my contribution is valued.
 
 ### Q24. Do you have any questions for me?
 [Added by: ChatGPT] [Status: Draft]
