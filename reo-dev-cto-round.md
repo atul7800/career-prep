@@ -70,11 +70,9 @@ I know I still have things to learn about the formal account-management side, bu
 
 One example was a Salesforce integration issue at ToolJet. The customer had configured Salesforce authentication, and the first user could connect and run queries. But when another user tried to run a query, the authentication flow did not start.
 
-I tried to understand why it worked for one user but not for another. During the investigation, I found that ToolJet was checking for one OAuth grant type, while the datasource was configured with another supported grant type.
+I reproduced the issue using a second account and used the browser's DevTools to compare what happened for the first and second users. That helped narrow the investigation to the authentication flow and PKCE.
 
-I documented the mismatch and shared the findings with Engineering. They made the code change to support both grant types.
-
-My part was investigating the issue and identifying the cause. I don't want to claim that I implemented or independently retested the final fix. But I made sure Engineering had clear information to work with.
+A developer then identified the actual cause in the code and implemented the fix. My contribution was reproducing the issue, gathering evidence through DevTools and giving Engineering a clear case to investigate. I didn't identify the underlying code-level cause or implement the fix myself.
 
 ### Q6. Tell me about a time you advocated for a customer.
 [Added by: ChatGPT] [Status: Draft]
@@ -147,11 +145,11 @@ I cannot decide their priorities, but I can provide the right context, follow up
 
 **Answer:**
 
-In customer support, I try not to stop at the first error message. I usually reproduce the issue, check the setup and narrow down where the problem is happening before escalating it.
+In customer support, I try not to stop at the first error message. I reproduce the issue, check the setup and gather evidence before escalating it.
 
-For example, with the Salesforce multi-user authentication issue, I compared what happened for the first user and the second user. That helped me identify the difference in the authentication flow and give Engineering a more specific finding.
+For example, with the Salesforce multi-user authentication issue, I reproduced the problem using a second account and used DevTools to compare the authentication behaviour. That helped narrow down where the issue was occurring. A developer then identified the actual code-level cause, which was related to PKCE.
 
-For me, taking initiative often means going one step further to understand the problem instead of passing it on too early.
+For me, taking initiative means doing the investigation I can, collecting useful evidence and making the handover to Engineering more specific. It doesn't mean claiming I found or fixed something that was identified by a developer.
 
 ### Q13. What does good customer ownership mean to you?
 [Added by: ChatGPT] [Status: Draft]
@@ -670,3 +668,40 @@ I'd want to understand who the main users and decision-makers are, what problems
 I'd also learn the main use cases, the data sources and integrations customers depend on, and where onboarding or adoption usually becomes difficult.
 
 Then I'd speak with customers and the internal teams to understand what successful customers do differently from customers who struggle. That would help me support existing accounts while also identifying patterns that could improve onboarding, documentation or the product itself.
+
+
+---
+
+## ChatGPT additions — remaining high-value agenda questions
+
+These are the only additional questions I think are worth adding. Agendas 4 and 5 are already adequately covered by the existing questions, so I have not added more just to increase the count.
+
+### Q31. How would you handle a customer request that you believe is not the right solution?
+[Added by: ChatGPT] [Status: Draft]
+
+**Agenda 2 — Ownership, accountability and customer advocacy**
+
+**Answer:**
+
+I'd first understand the problem behind the request rather than immediately agreeing to the solution they suggested.
+
+I would ask what they are trying to achieve, what is not working today and why they think that particular change is needed. There may be a simpler way to solve the problem, or there may be a product limitation we need to acknowledge.
+
+If I think their proposed approach has risks or won't solve the underlying problem, I would explain that clearly and discuss alternatives with them. If it needs a product or engineering decision, I would bring the context to the right team.
+
+For me, advocating for a customer means helping them get to the right outcome, not automatically agreeing to every requested implementation.
+
+### Q32. How would you turn repeated customer issues into useful feedback for Product and Engineering?
+[Added by: ChatGPT] [Status: Draft]
+
+**Agenda 3 — Cross-functional collaboration and business outcomes**
+
+**Answer:**
+
+I would look for patterns across customer conversations rather than treating every issue as an isolated request.
+
+I would document the problem customers are trying to solve, how often it comes up, which workflows are affected and the impact it has on them. I would also separate the underlying problem from the solution a customer is asking for, because different customers may describe the same need in different ways.
+
+Then I would share those findings with Product and Engineering, along with specific examples and any evidence I have. I would also close the loop by keeping track of the decision and communicating back to customers where appropriate.
+
+That way, customer feedback becomes useful input for product decisions, rather than just a list of feature requests.
