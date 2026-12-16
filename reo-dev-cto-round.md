@@ -17,6 +17,7 @@ Keep answers true to real experience. Do not invent anything.
 - Date and time: Thursday, 17 December 2026, time: _to fill_
 - Length: 30 minutes
 
+---
 
 ### Q1. Tell me about yourself and your professional journey.
 [Added by: ChatGPT] [Status: Draft]
