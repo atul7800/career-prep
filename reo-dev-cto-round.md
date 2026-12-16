@@ -585,3 +585,88 @@ I am not worried about it. I am clear that it is my learning area. In the first 
 - As CTO, what do you want the Technical Account Manager to bring back from customers to the product and engineering team?
 - What does a great customer relationship look like at Reo.dev one year from now?
 - After the Series A, what is the biggest change you expect in how you work with customers?
+
+
+## ChatGPT additions — Agenda 1: Motivation, mission and growth journey
+
+These questions deepen Agenda 1 rather than replace Claude's questions. Where an angle overlaps, the distinction is stated explicitly.
+
+### Q25. Reo.dev works with developer intent data. Why do you think this problem matters to the companies using it?
+[Added by: ChatGPT] [Status: Draft]
+
+**Relationship to Claude's C7 and C10:** Similar subject, but this question focuses on the customer's business problem, not just describing Reo.dev or its current stage.
+
+**Answer:**
+
+Companies that build products for developers often have a gap between product interest and what their sales team can see. Developers may be trying a product, reading its documentation, installing a package or using an open-source version without filling out a form or speaking to sales.
+
+That means a company may have real interest from a potential customer but not know which account it is coming from or how serious that interest is.
+
+My understanding is that Reo.dev brings these signals together and helps GTM teams identify which companies and people may be evaluating their product. That can help them focus their time on more relevant conversations instead of treating every account the same way.
+
+### Q26. How would you explain Reo.dev's value to a potential customer who says, "We already have a CRM. Why do we need this?"
+[Added by: ChatGPT] [Status: Draft]
+
+**Relationship to Claude's C7 and C10:** Related to understanding the product, but this tests whether you can explain its value from a customer's point of view.
+
+**Answer:**
+
+I'd explain that a CRM is useful for managing the accounts and contacts a company already knows about. But a CRM may not show all the technical activity happening before a developer becomes a known lead.
+
+My understanding is that Reo.dev adds that missing context by bringing together signals such as GitHub activity, package installs, documentation engagement and product usage. It can help a team understand which companies may be evaluating its product and identify the relevant technical people.
+
+So I wouldn't position it as a replacement for their CRM. I'd explain how it can add developer-intent information to the systems and workflows they already use.
+
+### Q27. What do you think could be challenging for Reo.dev as it grows?
+[Added by: ChatGPT] [Status: Draft]
+
+**Relationship to Claude's C11:** Similar theme, but Claude's question asks what excites you about joining at this stage. This one tests whether you can think about the company's challenges as it scales.
+
+**Answer:**
+
+One challenge could be maintaining trust in the quality and usefulness of the signals as the amount of data and number of customers grow.
+
+Customers will rely on these signals to decide which accounts to focus on. So accuracy, freshness, coverage and clear explanations of what a signal means will matter. If customers repeatedly see signals that don't match what is happening in their market, they may stop trusting the product.
+
+Another challenge is helping customers connect those signals to their existing workflows, such as their CRM and sales processes. The product needs to provide useful information, but customers also need to know how to act on it.
+
+I would see the TAM role as an important source of customer feedback here: understanding where customers get value, where they lose trust and what is making adoption difficult.
+
+### Q28. If you joined Reo.dev, how would you decide whether a customer is actually getting value from the product?
+[Added by: ChatGPT] [Status: Draft]
+
+**Relationship to ChatGPT Q15 and Claude's C10:** Related to customer value, but this asks how you would measure value in practice rather than how you would help an unhappy customer.
+
+**Answer:**
+
+I'd start by understanding why the customer bought Reo.dev and what they wanted to improve. For example, are they trying to identify more relevant accounts, find the right technical buyers, improve outreach timing or understand developer adoption?
+
+Then I'd look at whether the product is helping with that goal. I'd want to understand which signals they use, whether those signals are reaching the right people or workflows, and whether the sales or marketing team is acting on them.
+
+I'd also ask the customer what has become easier or more effective since adopting the product. I wouldn't assume that high usage alone means value. I'd connect product activity to the outcome the customer originally wanted.
+
+### Q29. Reo.dev is expanding its product around AI agents and agent-driven evaluations. What do you think that could mean for its customers?
+[Added by: ChatGPT] [Status: Draft]
+
+**Relationship to Claude's C7 and C10:** This is a more specific product-direction question. It explores Reo.dev's newer Agent Intent Gateway direction rather than its general developer-intent proposition.
+
+**Answer:**
+
+My understanding from Reo.dev's recent announcement is that it is looking beyond activity from human developers and also trying to capture when AI agents evaluate a product through interfaces such as MCP, documentation, APIs or CLI workflows.
+
+I think this could become important because a company may be evaluated by an AI agent before a person speaks to its sales team. If that activity can be connected to the right account and understood properly, it gives the company another way to see that its product is being explored.
+
+For customers, the value would be better visibility into how their product is being evaluated and the ability to respond with relevant information at the right time. I would be careful not to assume every agent interaction represents buying intent; the context and quality of the signal still matter.
+
+### Q30. What would you want to learn first about Reo.dev's customers if you joined?
+[Added by: ChatGPT] [Status: Draft]
+
+**Relationship to Claude's C11 and Q22:** Related to joining at this stage and the first 30 days, but this focuses specifically on understanding the customer base and its needs.
+
+**Answer:**
+
+I'd want to understand who the main users and decision-makers are, what problems lead them to adopt Reo.dev, and what outcomes they expect from it.
+
+I'd also learn the main use cases, the data sources and integrations customers depend on, and where onboarding or adoption usually becomes difficult.
+
+Then I'd speak with customers and the internal teams to understand what successful customers do differently from customers who struggle. That would help me support existing accounts while also identifying patterns that could improve onboarding, documentation or the product itself.
