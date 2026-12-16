@@ -363,20 +363,7 @@ I would say: "GitHub lets each account make only a fixed number of requests in o
 
 So I say what happened, why, when it will work again, and what we are doing about it. No jargon unless they ask for it.
 
-### Q7. What do you understand about what Reo.dev does?
-[Added by: Claude] [Status: Draft]
-
-**Answer:**
-
-Reo.dev helps companies that sell tools to developers. It looks at developer activity, like GitHub, docs and product usage, and finds which companies and developers are showing real interest.
-
-That helps sales and marketing teams know who to talk to, and when.
-
-My assignment was a small version of the same idea. It took raw GitHub activity and turned it into a few clear, ranked signals that a person can act on.
-
-_Atul: read Reo.dev's homepage tonight and use their own words here._
-
-### Q8. How technical are you? Can you read code, work with APIs, write SQL?
+### Q7. How technical are you? Can you read code, work with APIs, write SQL?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -389,7 +376,7 @@ For SQL, I have used it inside ToolJet queries, mainly for fixing and debugging 
 
 I also use AI coding tools like Claude Code a lot. But I make sure I understand and test what they produce.
 
-### Q9. Tell me about a time a number or result looked right but was wrong.
+### Q8. Tell me about a time a number or result looked right but was wrong.
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -402,7 +389,7 @@ I fixed it by asking for proof. Now a person counts as a repeat helper only if t
 
 The lesson for me: the name of a field is not always its meaning. Check what the data really says.
 
-### Q10. How do you use AI tools in your day-to-day work?
+### Q9. How do you use AI tools in your day-to-day work?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -419,7 +406,7 @@ These questions follow the five agenda points in the invite from Gaurav Jain (CT
 
 ### Agenda 1: Motivation, mission and growth journey
 
-### Q11. What do you know about Reo.dev and where the company is today?
+### Q10. What do you know about Reo.dev and where the company is today?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -430,7 +417,7 @@ I also read that you raised an 11.3 million dollar Series A this year, led by El
 
 _Atul: check Reo.dev's homepage tonight and use their own words for what they do._
 
-### Q12. What excites you about joining a company at this stage?
+### Q11. What excites you about joining a company at this stage?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -443,7 +430,7 @@ I also like that the product is technical and the customers are technical. So I 
 
 ### Agenda 2: Ownership, accountability and customer advocacy
 
-### Q13. Tell me about a mistake you made and how you handled it.
+### Q12. Tell me about a mistake you made and how you handled it.
 [Added by: Claude] [Status: Draft — similar to ChatGPT's Q18, but this one uses a real story]
 
 **Answer:**
@@ -456,7 +443,7 @@ So I went back and traced where the date came from. I found the wording that cau
 
 What I learned: before I share a date with a customer, I confirm exactly which change that date is for.
 
-### Q14. Tell me about a time you took ownership of something that was not handed to you fully ready.
+### Q13. Tell me about a time you took ownership of something that was not handed to you fully ready.
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -467,7 +454,7 @@ I had four handover sessions with my colleague, and I had to get up to speed qui
 
 The project is still going on. But I owned it from the day I took it over.
 
-### Q15. Tell me about a time you pushed for something the customer needed.
+### Q14. Tell me about a time you pushed for something the customer needed.
 [Added by: Claude] [Status: Draft — similar to ChatGPT's Q6; different story]
 
 **Answer:**
@@ -482,7 +469,7 @@ Then I sent the customer an update about the plan, but I did not promise a date,
 
 ### Agenda 3: Cross-functional work and business outcomes
 
-### Q16. Tell me about a time your work helped a business outcome.
+### Q15. Tell me about a time your work helped a business outcome.
 [Added by: Claude] [Status: Draft — uses the same story as ChatGPT's Q6 and Q9, told for business impact]
 
 **Answer:**
@@ -495,7 +482,7 @@ Engineering built it and released it in a long-term support version.
 
 My part was making sure the request did not get lost, and that the customer always knew where it stood. I did not build the feature myself.
 
-### Q17. How do you work with Product and Engineering when a customer escalates?
+### Q16. How do you work with Product and Engineering when a customer escalates?
 [Added by: Claude] [Status: Draft — similar to ChatGPT's Q8; this one adds a real escalation]
 
 **Answer:**
@@ -510,7 +497,7 @@ The point was that everyone, the customer and our teams, looked at the same fact
 
 ### Agenda 4: Leadership, career goals and fast-paced startups
 
-### Q18. What is your leadership approach? Have you led people?
+### Q17. What is your leadership approach? Have you led people?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -521,7 +508,7 @@ But I lead through ownership. When a customer issue involves many people, I take
 
 For me, leading means people can trust that if I own something, it will not be dropped. I want to grow into leading people too. But first I want to be the person others can rely on.
 
-### Q19. Tell me about a time you had to learn something new very quickly.
+### Q18. Tell me about a time you had to learn something new very quickly.
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -532,7 +519,7 @@ It happened again when I joined the customer migration project. I had four hando
 
 I learn fastest by doing real work and asking specific questions.
 
-### Q20. How do you handle many customers and tasks at the same time?
+### Q19. How do you handle many customers and tasks at the same time?
 [Added by: Claude] [Status: Draft — related to ChatGPT's Q16]
 
 **Answer:**
@@ -545,7 +532,7 @@ Third, I give updates even when there is no news yet. Then customers don't have 
 
 ### Agenda 5: Culture, values and expectations
 
-### Q21. What kind of work culture brings out your best?
+### Q20. What kind of work culture brings out your best?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -556,7 +543,7 @@ I also like being trusted with ownership. Give me a clear goal, and let me figur
 
 And I like working close to Engineering and Product. In a technical product, that is where a customer problem actually gets solved.
 
-### Q22. What do you expect from us, and from your manager?
+### Q21. What do you expect from us, and from your manager?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
@@ -569,7 +556,7 @@ And I hope to have access to the product and engineering teams, so I can solve c
 
 ### Final executive check
 
-### Q23. Is there anything that worries you about this role?
+### Q22. Is there anything that worries you about this role?
 [Added by: Claude] [Status: Draft]
 
 **Answer:**
