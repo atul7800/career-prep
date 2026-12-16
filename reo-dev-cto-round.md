@@ -62,4 +62,3 @@ _to fill_
 
 - _to fill_
 
-<!-- GPT WRITE-ACCESS TEST: temporary marker; safe to remove -->
