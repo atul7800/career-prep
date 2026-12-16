@@ -329,3 +329,135 @@ It's satisfying when the customer gets a working solution and understands what w
 - How do you see the Technical Account Manager role evolving as Reo.dev grows?
 - How does the TAM team work with Product and Engineering when customer feedback points to a product gap?
 
+
+## Claude question bank — CTO round
+
+ChatGPT's questions above cover your story and how you work with customers. These ones cover what a CTO is more likely to dig into: how technical you are, the assignment, data quality and debugging. Short sentences, so they are easy to say out loud.
+
+### C1. In two minutes, what did you build for the assignment?
+[Added by: Claude] [Status: Draft]
+
+**Answer:**
+
+I built a small triage tool for open-source projects. It reads live data from GitHub and deps.dev for a repo.
+
+It looks for three problems. One, the team got slow at reviewing PRs. Two, a repeat contributor is waiting more than 7 days with no reply. Three, bug reports jumped after a new release.
+
+Each problem gets a score from 0 to 100, and the app shows the exact maths. Then it writes a ready message, like a Slack nudge. But nothing is sent until a person clicks Approve.
+
+The main idea is simple: turn raw developer activity into a few clear alerts that a person can trust and act on.
+
+### C2. How much of the assignment did you build yourself? Did you use AI?
+[Added by: Claude] [Status: Draft]
+
+**Answer:**
+
+Yes, I used Claude Code to write most of the code. The brief allowed it.
+
+My part was deciding what to build and checking that it was right. I decided the rules and the limits, I tested it on real repos, and I questioned numbers that looked wrong.
+
+For example, pydantic first looked 25 times slower than normal. I checked the PRs behind that number. They were maintainers merging their own work in 30 minutes. So we changed the rule to count only outside contributors. After that it was about 14 times slower. Still a real problem, but the size was now correct.
+
+So AI wrote the code, but I owned the decisions and the checking.
+
+_Atul: please check this matches how you really worked, and change the words if not._
+
+### C3. If 50 customers used this tool tomorrow, what would break first?
+[Added by: Claude] [Status: Draft]
+
+**Answer:**
+
+The GitHub rate limit would break first. One visit uses about 33 requests. One token allows 5,000 requests an hour. So 5,000 divided by 33 is about 151 visits an hour.
+
+Second, the status is saved only in the browser. So a team cannot share one queue.
+
+To fix it, I would do three things. Keep GitHub's answers on the server for a few minutes, so many visitors share one answer. Use a separate token per customer. And save the status in a shared database.
+
+### C4. A customer tells you, "Your data is wrong." What do you do?
+[Added by: Claude] [Status: Draft]
+
+**Answer:**
+
+First, I would not defend the data, and I would not agree straight away. I would ask for one specific example: which record, which number, and what they expected to see.
+
+Then I would check that example end to end. Where did the data come from? Did we process it correctly? Is it shown correctly on the screen?
+
+Usually it is one of three things. The source data is different from what they think. Our logic has a gap. Or the number means something different from what they assume.
+
+Then I tell them what I found, in simple words. If it is our bug, I share the example with Engineering with clear steps.
+
+I did the same thing in my assignment. I compared my counts with GitHub's own totals. Mine were lower, which was expected, because I load at most 500 items. If mine had been higher, that would have been a bug.
+
+### C5. A customer's integration suddenly stopped working. How do you debug it?
+[Added by: Claude] [Status: Draft]
+
+**Answer:**
+
+I start with three questions. What exactly stopped? When did it stop? What changed around that time?
+
+Then I try to reproduce it on the same version and setup as the customer. I check the actual request and response, for example in the browser's DevTools, or with Postman or curl.
+
+I look at the status code and the error message. 401 or 403 usually means a login or permission problem, like an expired token. 429 means a rate limit. 500 means something failed on the server side.
+
+Once I find where it breaks, I either give the customer a fix or workaround, or I send Engineering clear steps, the request, the response and what I expected.
+
+### C6. How would you explain a technical issue to a non-technical customer? Take rate limits as an example.
+[Added by: Claude] [Status: Draft]
+
+**Answer:**
+
+I would say: "GitHub lets each account make only a fixed number of requests in one hour. With a token it is 5,000. We reached that number, so GitHub paused us. It starts working again at this time. To stop it happening again, we will store recent answers for a few minutes, so we ask GitHub less often."
+
+So I say what happened, why, when it will work again, and what we are doing about it. No jargon unless they ask for it.
+
+### C7. What do you understand about what Reo.dev does?
+[Added by: Claude] [Status: Draft]
+
+**Answer:**
+
+Reo.dev helps companies that sell tools to developers. It looks at developer activity, like GitHub, docs and product usage, and finds which companies and developers are showing real interest.
+
+That helps sales and marketing teams know who to talk to, and when.
+
+My assignment was a small version of the same idea. It took raw GitHub activity and turned it into a few clear, ranked signals that a person can act on.
+
+_Atul: read Reo.dev's homepage tonight and use their own words here._
+
+### C8. How technical are you? Can you read code, work with APIs, write SQL?
+[Added by: Claude] [Status: Draft]
+
+**Answer:**
+
+I started as a frontend developer, so I can read and debug JavaScript.
+
+In my current role, I work with APIs every day. I test REST APIs with Postman and curl, check requests in DevTools, and debug things like OAuth and SSO setups.
+
+For SQL, I have used it inside ToolJet queries, mainly for fixing and debugging queries. I would not call myself a SQL expert yet, but I can work with it and I learn fast.
+
+I also use AI coding tools like Claude Code a lot. But I make sure I understand and test what they produce.
+
+### C9. Tell me about a time a number or result looked right but was wrong.
+[Added by: Claude] [Status: Draft]
+
+**Answer:**
+
+In my assignment, GitHub labels some people as "contributors". At first my app treated all of them as outside helpers.
+
+But staff also get that same label. So the app showed staff members as "ignored helpers".
+
+I fixed it by asking for proof. Now a person counts as a repeat helper only if they have at least 2 accepted PRs that I can actually see in the data.
+
+The lesson for me: the name of a field is not always its meaning. Check what the data really says.
+
+### C10. How do you use AI tools in your day-to-day work?
+[Added by: Claude] [Status: Draft]
+
+**Answer:**
+
+I use Claude Code a lot, including with the ToolJet MCP plugin, to build and change internal tools.
+
+The way I use it: I decide the scope first, I give it clear limits, and I test the output myself. I don't trust it blindly.
+
+For example, once the AI told me Salesforce did not support PKCE login. I checked myself, found the "Authorization Code with PKCE" option, and connected it successfully.
+
+So for me AI makes me faster, but I stay responsible for whether the result is correct.
