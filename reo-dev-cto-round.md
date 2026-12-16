@@ -404,6 +404,8 @@ So for me AI makes me faster, but I stay responsible for whether the result is c
 
 These questions follow the five agenda points in the invite from Gaurav Jain (CTO). His focus is "strategic alignment, long-term potential, and final executive check". Where one of these is close to a ChatGPT question, the tag says so, so Atul can pick one version.
 
+---
+
 ### Agenda 1: Motivation, mission and growth journey
 
 ### Q10. What do you know about Reo.dev and where the company is today?
@@ -427,6 +429,8 @@ At this stage, things are not fully set yet. The customer process, the playbooks
 At a big company, I would follow a process someone else built. Here, I can help build it.
 
 I also like that the product is technical and the customers are technical. So I can use what I know about APIs and integrations every day, not just manage accounts.
+
+---
 
 ### Agenda 2: Ownership, accountability and customer advocacy
 
@@ -467,6 +471,8 @@ That small detail changed the plan. Engineering decided to build a new, lighter 
 
 Then I sent the customer an update about the plan, but I did not promise a date, because we did not have one yet.
 
+---
+
 ### Agenda 3: Cross-functional work and business outcomes
 
 ### Q15. Tell me about a time your work helped a business outcome.
@@ -494,6 +500,8 @@ I wrote a reply that went through each requirement one by one. I used only answe
 I also made a simple tracker. It listed every issue with its current status, the permanent fix, and the date if we had one. Then I set up a call between the customer and our Product and Engineering teams.
 
 The point was that everyone, the customer and our teams, looked at the same facts.
+
+---
 
 ### Agenda 4: Leadership, career goals and fast-paced startups
 
@@ -530,6 +538,8 @@ Second, I write things down. For a big escalation, I keep a tracker with each is
 
 Third, I give updates even when there is no news yet. Then customers don't have to chase me, and I can focus on the real work.
 
+---
+
 ### Agenda 5: Culture, values and expectations
 
 ### Q20. What kind of work culture brings out your best?
@@ -554,6 +564,8 @@ I expect honest feedback, early and often. I am still growing into the account-m
 
 And I hope to have access to the product and engineering teams, so I can solve customer problems properly and don't just pass them on.
 
+---
+
 ### Final executive check
 
 ### Q22. Is there anything that worries you about this role?
@@ -564,6 +576,8 @@ And I hope to have access to the product and engineering teams, so I can solve c
 The part I need to learn most is the business side of account management: renewals, account plans and growing an account. I have done the technical and customer side every day, but not with that title.
 
 I am not worried about it. I am clear that it is my learning area. In the first few months, I would learn how your team does it, and ask for feedback early.
+
+---
 
 ### More questions to ask Gaurav (different from ChatGPT's Q24)
 [Added by: Claude] [Status: Draft]
